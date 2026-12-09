@@ -33,6 +33,7 @@ body.wrapup .brand,body.wrapup .clock span{color:#fff}
 .clock span{font-size:.45em;color:var(--dim);margin-left:.3em}
 .status{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.5vh}
 .label{font:700 clamp(18px,2vw,42px)/1.1 Roboto,sans-serif;color:var(--red)}
+.gohome .count{font-size:min(8vw,160px);color:var(--red)}
 .count{font:900 clamp(64px,10.5vw,220px)/.92 Roboto,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.04em;white-space:nowrap}
 .sub{font:500 clamp(15px,1.4vw,30px)/1.3 Roboto,sans-serif;color:var(--dim);max-width:30ch}
 .bar{height:1.4vh;min-height:8px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden}
@@ -83,7 +84,7 @@ body.wrapup .count{animation:pulse 1s ease-in-out infinite alternate}
 .board{padding:6vh 4vw 5vh 4.5vw}.memes{padding:6vh 4.5vw 5vh 4vw}
 .brand{font-size:2.8vw}.brand small{font-size:1.15vw}
 .clock{font-size:3.6vw}
-.label{font-size:2.2vw}.count{font-size:11vw}.sub{font-size:1.6vw}
+.label{font-size:2.2vw}.count{font-size:11vw}.gohome .count{font-size:8vw}.sub{font-size:1.6vw}
 .sched li{font-size:1.45vw;padding:1.3vh 0}
 .mt,.mb{font-size:3.7vw}.mid div{font-size:11vw}
 .dots i{width:.8vw;height:.8vw}
@@ -98,7 +99,7 @@ body.wrapup .count{animation:pulse 1s ease-in-out infinite alternate}
     <div class="mid"><div id="mid"></div></div>
     <div class="mb" id="mb"></div>
   </div>
-  <div class="foot"><span id="ctr">Meme 1 of 20 · all original, all accurate</span><span class="dots" id="dots"></span></div>
+  <div class="foot"><span id="ctr"></span><span class="dots" id="dots"></span></div>
 </section>
 </div>
 <div class="hint" id="hint">Click for fullscreen · B = 15-min break · L = 30-min lunch · Esc = cancel</div>
@@ -111,7 +112,8 @@ const SCHEDULE=[
   {start:"12:00",min:30,name:"Lunch"},
   {start:"14:30",min:15,name:"Afternoon break"}
 ];
-const WORKDAY_END="17:00";
+const WORKDAY_END="16:30";   // home-time countdown target
+const GOHOME_UNTIL="18:00";  // show the go-home screen until this time
 const MEME_SECONDS=12;
 const WRAPUP_SECONDS=120;
 
@@ -137,6 +139,16 @@ const MEMES=[
  ["IT tip: restart it","then restart it again, but with feeling","↻"],
  ["Friday, 4:59 PM","Someone: quick question…","4:59"]
 ].map(([t,b,m])=>({t,b,m}));
+const HOME_MEMES=[
+ ["4:29 PM: coat on, bag packed","staring at the clock like it owes me money","4:29"],
+ ["Things I'm taking home tonight:","zero emails","0"],
+ ["Boss: got a minute before you leave?","Me: already in the car","BYE"],
+ ["The parking lot at 4:31","basically a Formula 1 start","GO"],
+ ["Work-life balance","means leaving at 4:30 like you mean it","4:30"],
+ ["Your desk will still be here tomorrow","So will the paper jam","TRAY 4"],
+ ["Me logging off at 4:30","like I just defused a bomb","OFF"],
+ ["Inbox at 4:30","'I'll deal with you tomorrow'","LATER"]
+].map(([t,b,m])=>({t,b,m}));
 const TINTS=["#D8262F","#181B1D","#B41D24","#252A2F"];
 
 const $=id=>document.getElementById(id);
@@ -148,6 +160,9 @@ const dur=s=>{s=Math.max(0,Math.ceil(s));const h=Math.floor(s/3600),m=Math.floor
 let manual=null; // {start,end,name}
 
 const BREAK_QUIPS=["Step away from the keyboard.","Your inbox will survive. Probably.","Hydrate. Caffeinate. Repeat.","Pretend you can't hear the phone."];
+const HOME_QUIPS=["Last stretch. Do not open a new spreadsheet.","Do not make eye contact with anyone holding a clipboard.","Start saving your work. Slowly. Casually.","Nothing new starts after 4. That's the law (it's not)."];
+const GO_QUIPS=["The printer will miss you. Nobody else will notice.","Unplug. Your inbox can't follow you. Probably.","Last one out: lights off, coffee pot off.","Go. Before someone says \"quick question\"."];
+let homeMode=false;
 const WORK_QUIPS=["Look busy. Or actually be busy.","Coffee is a valid strategy.","Every email you send now delays the next one.","You can do this. Probably."];
 
 function tick(){
@@ -175,27 +190,31 @@ function tick(){
     pct=Math.min(100,Math.max(0,100*(now-from)/(next.s-from)));
     sub=left<300?"Start walking slowly toward the kettle.":WORK_QUIPS[qi];
   }else{
-    const end=at(now,WORKDAY_END);
-    if(now<end){label="Home time in";count=dur((end-now)/1000);sub="No more breaks today. Stay strong.";pct=100*(1-(end-now)/(end-at(now,"08:00")))}
-    else{label="That's a wrap";count="BYE";sub="Turn off the lights. Leave the coffee pot clean.";pct=100}
+    const end=at(now,WORKDAY_END),last=slots[slots.length-1];
+    if(now<end){const left=(end-now)/1000;wrap=left<=WRAPUP_SECONDS;label=wrap?"Pack it up! Home time in":"Home time in";count=dur(left);sub=wrap?"Shut it down. Walk, don't run.":HOME_QUIPS[qi];pct=100*(now-last.e)/(end-last.e)}
+    else if(now<at(now,GOHOME_UNTIL)){label="It's 4:30. You know what that means.";count="GO HOME";sub=GO_QUIPS[qi];pct=100;document.body.classList.add("gohome")}
+    else{label="That's a wrap";count="BYE";sub="Why is this screen still on? Go home.";pct=100}
   }
+  if(!(now>=at(now,WORKDAY_END)&&now<at(now,GOHOME_UNTIL)))document.body.classList.remove("gohome");
+  const hm=!weekend&&!cur&&!next;if(hm!==homeMode){homeMode=hm;mi=0}
   document.body.classList.toggle("wrapup",wrap);
   $("label").textContent=label;$("count").textContent=count;$("sub").textContent=sub;$("bar").style.width=pct.toFixed(2)+"%";
-  $("sched").innerHTML=slots.map(s=>{const st=now>=s.e?"done":(now>=s.s?"now":"");return `<li class="${st}"><b>${fmt12(s.start)}</b><span>${s.name}</span><em>${s.min} min</em></li>`}).join("");
+  $("sched").innerHTML=slots.map(s=>{const st=now>=s.e?"done":(now>=s.s?"now":"");return `<li class="${st}"><b>${fmt12(s.start)}</b><span>${s.name}</span><em>${s.min} min</em></li>`}).join("")
+    +`<li class="${now>=at(now,WORKDAY_END)?"now":""}"><b>${fmt12(WORKDAY_END)}</b><span>Home time</span><em>∞</em></li>`;
 }
 
 let mi=Math.floor(Math.random()*MEMES.length);
 function showMeme(){
-  const m=MEMES[mi],card=$("card");
+  const L=homeMode?HOME_MEMES:MEMES;if(mi>=L.length)mi=0;
+  const m=L[mi],card=$("card");
   card.classList.add("out");
   setTimeout(()=>{
     $("mt").textContent=m.t;$("mb").textContent=m.b;$("mid").textContent=m.m;
     card.style.setProperty("--tint",TINTS[mi%TINTS.length]);
-    $("ctr").textContent=`Meme ${mi+1} of ${MEMES.length} · all original, all accurate`;
-    const k=MEMES.length,start=Math.floor(mi/10)*10;
+    const k=L.length,start=Math.floor(mi/10)*10;
     $("dots").innerHTML=Array.from({length:Math.min(10,k-start)},(_,i)=>`<i class="${start+i===mi?"on":""}"></i>`).join("");
     card.classList.remove("out");
-    mi=(mi+1)%MEMES.length;
+    mi=(mi+1)%L.length;
   },600);
 }
 
