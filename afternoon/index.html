@@ -149,6 +149,18 @@ const HOME_MEMES=[
  ["Me logging off at 4:30","like I just defused a bomb","OFF"],
  ["Inbox at 4:30","'I'll deal with you tomorrow'","LATER"]
 ].map(([t,b,m])=>({t,b,m}));
+const LUNCH_MEMES=[
+ ["Me at 11:58","refreshing the clock like it's concert tickets","11:58"],
+ ["Whoever microwaves fish in the office","We have questions. Mostly: why?","FISH"],
+ ["Me: I packed a healthy lunch","Also me at 12:01: so who's ordering?","12:01"],
+ ["Labelled my lunch with my name","It's still gone. Labels are a suggestion.","NAME"],
+ ["The microwave line at 12:00","longer than the line at the bank","QUEUE"],
+ ["\"Just 30 seconds\" on the microwave","Still frozen in the middle. Every time.","0:30"],
+ ["Eating lunch at my desk","so my keyboard can have lunch too","CRUMBS"],
+ ["Lunch break: 30 minutes","Deciding what to eat: 25 minutes","25"],
+ ["Someone's leftovers in the fridge","have been there since the last budget meeting","2025"],
+ ["Post-lunch meeting at 12:30","Me: fighting the food coma like a final boss","ZZZ"]
+].map(([t,b,m])=>({t,b,m}));
 const TINTS=["#D8262F","#181B1D","#B41D24","#252A2F"];
 
 const $=id=>document.getElementById(id);
@@ -162,7 +174,7 @@ let manual=null; // {start,end,name}
 const BREAK_QUIPS=["Step away from the keyboard.","Your inbox will survive. Probably.","Hydrate. Caffeinate. Repeat.","Pretend you can't hear the phone."];
 const HOME_QUIPS=["Last stretch. Do not open a new spreadsheet.","Do not make eye contact with anyone holding a clipboard.","Start saving your work. Slowly. Casually.","Nothing new starts after 4. That's the law (it's not)."];
 const GO_QUIPS=["The printer will miss you. Nobody else will notice.","Unplug. Your inbox can't follow you. Probably.","Last one out: lights off, coffee pot off.","Go. Before someone says \"quick question\"."];
-let homeMode=false;
+let homeMode=false,setName="work";
 const FOCUS=document.documentElement.dataset.focus||"";
 const WORK_QUIPS=["Look busy. Or actually be busy.","Coffee is a valid strategy.","Every email you send now delays the next one.","You can do this. Probably."];
 
@@ -202,7 +214,7 @@ function tick(){
     else{label="That's a wrap";count="BYE";sub="Why is this screen still on? Go home.";pct=100;word=true}
   }
   document.body.classList.toggle("gohome",word);
-  const hm=FOCUS==="home"||(!FOCUS&&home);if(hm!==homeMode){homeMode=hm;mi=0}
+  const sn=FOCUS==="home"||(!FOCUS&&home)?"home":(FOCUS==="lunch"||(cur&&cur.key==="lunch"))?"lunch":"work";if(sn!==setName){setName=sn;mi=0}
   document.body.classList.toggle("wrapup",wrap);
   $("label").textContent=label;$("count").textContent=count;$("sub").textContent=sub;$("bar").style.width=pct.toFixed(2)+"%";
   $("sched").innerHTML=all.map(s=>{const st=now>=s.e?"done":(now>=s.s||FOCUS===s.key?"now":"");return `<li class="${st}"><b>${fmt12(s.start)}</b><span>${s.name}</span><em>${s.min} min</em></li>`}).join("")
@@ -211,7 +223,7 @@ function tick(){
 
 let mi=Math.floor(Math.random()*MEMES.length);
 function showMeme(){
-  const L=homeMode?HOME_MEMES:MEMES;if(mi>=L.length)mi=0;
+  const L=setName==="home"?HOME_MEMES:setName==="lunch"?LUNCH_MEMES:MEMES;if(mi>=L.length)mi=0;
   const m=L[mi],card=$("card");
   card.classList.add("out");
   setTimeout(()=>{
