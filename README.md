@@ -14,6 +14,6 @@ Office TV pages: live clock, break countdown, rotating office memes.
 
 ## Editing
 
-1. Change times or memes in `index.html` (`SCHEDULE`, `MEMES`, `LUNCH_MEMES`, `HOME_MEMES` at the top of the script).
+1. Change times or memes in `index.html` (`SCHEDULE`, `MORNING_MEMES`, `LUNCH_MEMES`, `AFTERNOON_MEMES`, `HOME_MEMES`, plus `MEMES` for the all-day page between breaks).
 2. Run `python build.py` to regenerate the four page folders.
 3. Commit and push. GitHub Pages updates in about a minute.

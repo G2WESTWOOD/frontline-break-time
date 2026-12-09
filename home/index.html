@@ -149,6 +149,30 @@ const HOME_MEMES=[
  ["Me logging off at 4:30","like I just defused a bomb","OFF"],
  ["Inbox at 4:30","'I'll deal with you tomorrow'","LATER"]
 ].map(([t,b,m])=>({t,b,m}));
+const MORNING_MEMES=[
+ ["Me at 9:00 AM: a person","Me at 9:59 AM: a coffee-powered person","9:59"],
+ ["First coffee is for survival","Second coffee is for personality","2 CUPS"],
+ ["Morning standup","where everyone stands and nobody's up","STAND"],
+ ["Monday morning inbox","loaded faster than I did","112"],
+ ["\"Good morning!\"","Let's not get carried away","GM"],
+ ["Snooze button: pressed 4 times","Still made it to morning break","4X"],
+ ["The coffee machine at 10:00","hardest-working employee in the building","BREW"],
+ ["Me on the morning call","camera off, dignity intact","CAM OFF"],
+ ["Breakfast at my desk","counts as a meeting with myself","TOAST"],
+ ["10 AM: been here an hour","accomplished one (1) login","1"]
+].map(([t,b,m])=>({t,b,m}));
+const AFTERNOON_MEMES=[
+ ["2:30 PM energy","like a phone at 3% battery","3%"],
+ ["Lunch was delicious","Now I'm fighting my eyelids for control","ZZZ"],
+ ["Me at 2:29","already holding my mug like a ticket","2:29"],
+ ["The afternoon slump","isn't a mood. It's a department.","SLUMP"],
+ ["Coffee number three","This one's purely structural","#3"],
+ ["3 PM invite: \"just a quick sync\"","It's an hour","60 MIN"],
+ ["Snack drawer at 2:30 PM","down to the emergency crackers","1 LEFT"],
+ ["My to-do list at 2:30","same as at 9:00, but I'm more tired","TO-DO"],
+ ["Halfway through the afternoon","Home time is in sight. Barely.","2 HRS"],
+ ["Afternoon break: 15 minutes","Stretching: 1. Scrolling: 14.","14"]
+].map(([t,b,m])=>({t,b,m}));
 const LUNCH_MEMES=[
  ["Me at 11:58","refreshing the clock like it's concert tickets","11:58"],
  ["Whoever microwaves fish in the office","We have questions. Mostly: why?","FISH"],
@@ -214,7 +238,7 @@ function tick(){
     else{label="That's a wrap";count="BYE";sub="Why is this screen still on? Go home.";pct=100;word=true}
   }
   document.body.classList.toggle("gohome",word);
-  const sn=FOCUS==="home"||(!FOCUS&&home)?"home":(FOCUS==="lunch"||(cur&&cur.key==="lunch"))?"lunch":"work";if(sn!==setName){setName=sn;mi=0}
+  const bk=FOCUS||(cur&&cur.key)||"";const sn=FOCUS==="home"||(!FOCUS&&home)?"home":["morning","lunch","afternoon"].includes(bk)?bk:"work";if(sn!==setName){setName=sn;mi=0}
   document.body.classList.toggle("wrapup",wrap);
   $("label").textContent=label;$("count").textContent=count;$("sub").textContent=sub;$("bar").style.width=pct.toFixed(2)+"%";
   $("sched").innerHTML=all.map(s=>{const st=now>=s.e?"done":(now>=s.s||FOCUS===s.key?"now":"");return `<li class="${st}"><b>${fmt12(s.start)}</b><span>${s.name}</span><em>${s.min} min</em></li>`}).join("")
@@ -223,7 +247,7 @@ function tick(){
 
 let mi=Math.floor(Math.random()*MEMES.length);
 function showMeme(){
-  const L=setName==="home"?HOME_MEMES:setName==="lunch"?LUNCH_MEMES:MEMES;if(mi>=L.length)mi=0;
+  const L={home:HOME_MEMES,morning:MORNING_MEMES,lunch:LUNCH_MEMES,afternoon:AFTERNOON_MEMES}[setName]||MEMES;if(mi>=L.length)mi=0;
   const m=L[mi],card=$("card");
   card.classList.add("out");
   setTimeout(()=>{
