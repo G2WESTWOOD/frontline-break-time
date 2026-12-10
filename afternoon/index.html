@@ -89,7 +89,7 @@ body.wrapup .count{animation:pulse 1s ease-in-out infinite alternate}
 .mt,.mb{font-size:3.7vw}.mid div{font-size:11vw}
 .dots i{width:.8vw;height:.8vw}
 }
-/* Dad-joke cards: charcoal card, coworker name (or groan) in the middle, punchline appears after a beat */
+/* Dad-joke cards: charcoal card, groan in the middle, punchline appears after a beat */
 .card.joke{background:#181B1D;color:#fff}
 .card.joke .mt,.card.joke .mb{color:#fff;font-family:Roboto,sans-serif;font-weight:900;text-transform:none;letter-spacing:-.01em;font-size:clamp(24px,3.1vw,64px);line-height:1.12}
 .card.joke .mid div{font-size:clamp(48px,6.5vw,140px);color:var(--red);text-transform:uppercase}
@@ -192,49 +192,44 @@ const LUNCH_MEMES=[
  ["Someone's leftovers in the fridge","have been there since the last budget meeting","2025"],
  ["Post-lunch meeting at 12:30","Me: fighting the food coma like a final boss","ZZZ"]
 ].map(([t,b,m])=>({t,b,m}));
-/* Dad jokes by time of day. Coworker jokes are about job titles only: keep them work-related and friendly. */
-const J=(t,b,who)=>({t,b,m:who||"BA-DUM-TSS",joke:true});
+/* Dad jokes by time of day. */
+const J=(t,b)=>({t,b,m:"BA-DUM-TSS",joke:true});
 const JOKES={
  morning:[
   J("Why did the coffee file a police report?","It got mugged."),
   J("What do you call a sad cup of coffee?","Depresso."),
   J("I told a joke about decaf this morning.","It had no punch."),
-  J("How does Thomas take his morning coffee?","Balanced: equal parts cream and sugar, fully reconciled.","Thomas"),
-  J("Why did Angus bring a ladder to the warehouse this morning?","He heard the stock was going up.","Angus"),
-  J("Why did Bill bring a pencil to the morning meeting?","To draw in new customers.","Bill"),
-  J("Why does Aleaha's calendar look tired by 10 AM?","Its days are numbered.","Aleaha"),
-  J("Why does James get in so early?","The early bird catches the worm. And the overnight emails.","James")
+  J("Why did the coffee taste like dirt?","It was ground this morning."),
+  J("What's coffee's favourite workout?","The French press."),
+  J("What do you call a cow that's up early?","Moo-tivated."),
+  J("Why did the alarm clock get fired?","It kept going off on the job.")
  ],
  lunch:[
   J("What do you call a fake noodle?","An impasta."),
   J("What did the lettuce say to the celery?","Quit stalking me."),
   J("I'm on a seafood diet.","I see food, and I eat it."),
-  J("Why does Inna eat her lunch so neatly?","She always stays inside the margins.","Inna"),
-  J("Why did Reuben bring a map to lunch?","To optimize the supply chain from fridge to microwave.","Reuben"),
-  J("Why did Nicole put a bow on her sandwich?","Good marketing makes everything more appetizing.","Nicole"),
-  J("Why is Rick still at the pizza box?","He's trying to close the deal on the last slice.","Rick"),
-  J("Why did the cookie go to the doctor?","It felt crummy.")
+  J("Why did the cookie go to the doctor?","It felt crummy."),
+  J("Why did the tomato blush?","It saw the salad dressing."),
+  J("What do you call cheese that isn't yours?","Nacho cheese."),
+  J("Why don't eggs tell jokes?","They'd crack each other up.")
  ],
  afternoon:[
   J("What time is the afternoon break?","2:30. Tooth-hurty. Book your dentist."),
   J("I'm reading a book about anti-gravity.","I can't put it down."),
   J("What do you call a sleeping bull at 2:30?","A bulldozer."),
-  J("Why did James put the afternoon break at 2:30?","Because tooth-hurty was too good a pun to waste.","James"),
-  J("How does Angus stay energized at 2:30?","He gets a lift.","Angus"),
-  J("Why doesn't Thomas get the afternoon slump?","He keeps plenty in reserve.","Thomas"),
-  J("Why doesn't Rick get the afternoon slump either?","He's always on an upward trend.","Rick"),
-  J("Bill's afternoon sales pitch:","Buy one coffee, get the rest of the afternoon free.","Bill")
+  J("Why was the math book sad?","It had too many problems."),
+  J("What do you call a belt made of watches?","A waist of time."),
+  J("Why did the computer nap at 2:30?","Too many tabs open."),
+  J("Why don't skeletons fight each other?","They don't have the guts.")
  ],
  home:[
   J("I asked the clock if it was 4:30 yet.","It said, \"Just a second.\""),
   J("Why did the scarecrow get promoted?","He was outstanding in his field. Then he went home at 4:30."),
-  J("What's James's other title at 4:30?","Chief Exit Officer.","James"),
-  J("Why does Thomas leave right at 4:30?","He balances the books, and the work-life too.","Thomas"),
-  J("Why is Nicole first to the door at 4:30?","She coordinated it perfectly.","Nicole"),
-  J("Aleaha's last task of the day:","Book tomorrow's 9 AM. Book tonight's couch.","Aleaha"),
-  J("Why does Reuben head home at 4:30 sharp?","Even VPs need to restock.","Reuben"),
-  J("Why does Inna leave right at 4:30?","Her day is fully rendered.","Inna"),
-  J("Why does Angus lock up right at 4:30?","He believes in shipping on time. Including himself.","Angus")
+  J("Why did the bicycle fall over at 4:29?","It was two tired."),
+  J("Why did the clock leave work early?","Its time was up."),
+  J("Why can't you trust stairs?","They're always up to something."),
+  J("What do you call a fish in a bow tie?","Sofishticated."),
+  J("Why did the golfer bring two pairs of pants?","In case he got a hole in one.")
  ]
 };
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
