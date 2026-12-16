@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontline Card Builder</title>
+<meta name="claude:search" content="A simple link builder for Frontline's office TV cards. Pick a card (announcement, shout-out, meeting in progress, countdown or safety reminders), fill in a few fields, see a live preview and copy the link to paste into the kiosk schedule.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, quick tool for a busy manager
+   IDEA: a form that writes a link, with the TV card previewed beside it
+   PICTURE: the live preview of the card at TV proportions
+   COLOUR and TYPE: Frontline charcoal and red on white; Roboto
+   LAYOUT: form left, preview right; stacks under 900px */
+:root{--red:#D8262F;--char:#181B1D;--line:#d9dcdf;--muted:#5d6268;--bg:#f4f5f6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--char);font:16px/1.5 Roboto,system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+header{background:var(--char);color:#fff;padding:18px max(5vw,16px);display:flex;align-items:baseline;gap:14px}
+header b{font:900 26px/1 Roboto,sans-serif;color:var(--red);letter-spacing:-.02em}
+header span{color:#b8bcc2;font-weight:500}
+.wrap{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:32px;padding:28px max(5vw,16px) 48px;max-width:1500px;margin:0 auto}
+h1{font:900 32px/1.1 Roboto,sans-serif;margin:0 0 6px;letter-spacing:-.01em}
+p.lead{margin:0 0 20px;color:var(--muted)}
+.types{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin-bottom:20px}
+.types button{font:700 15px/1.2 Roboto,sans-serif;min-height:48px;padding:10px;border:2px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;color:var(--char)}
+.types button[aria-pressed=true]{border-color:var(--red);background:var(--red);color:#fff}
+label{display:block;font-weight:700;margin:14px 0 6px}
+label small{font-weight:400;color:var(--muted)}
+input,textarea{width:100%;font:16px Roboto,sans-serif;padding:11px 12px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--char)}
+textarea{min-height:96px;resize:vertical}
+input:focus,textarea:focus,button:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.out{margin-top:24px;background:#fff;border:2px solid var(--line);border-radius:12px;padding:14px}
+.out code{display:block;font:14px/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;margin-bottom:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:700 15px Roboto,sans-serif;min-height:44px;padding:10px 18px;border-radius:10px;border:0;background:var(--red);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn.ghost{background:#fff;color:var(--char);border:2px solid var(--line)}
+.ok{color:#0b7a3e;font-weight:700;align-self:center}
+.pv{position:sticky;top:20px;align-self:start}
+.pv h2{font:700 15px/1 Roboto,sans-serif;color:var(--muted);margin:0 0 10px}
+.screen{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;border:6px solid #222}
+.screen iframe{position:absolute;left:0;top:0;width:1920px;height:1080px;border:0;transform-origin:0 0}
+.tip{color:var(--muted);font-size:14px;margin-top:10px}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}.pv{position:static}}
+</style>
+</head>
+<body>
+<header><b>Frontline</b><span>TV card builder</span></header>
+<div class="wrap">
+ <section>
+  <h1>Make a card for the TV</h1>
+  <p class="lead">Pick a card, fill it in, then copy the link into the kiosk schedule as the target URL.</p>
+  <div class="types" id="types" role="group" aria-label="Card type"></div>
+  <form id="form" autocomplete="off"></form>
+  <div class="out">
+   <code id="url"></code>
+   <div class="row"><button class="btn" id="copy" type="button">Copy link</button><a class="btn ghost" id="open" target="_blank" rel="noopener">Open full screen</a><span class="ok" id="ok" hidden>Copied</span></div>
+  </div>
+ </section>
+ <section class="pv">
+  <h2>Preview</h2>
+  <div class="screen" id="screen"><iframe id="frame" title="Card preview" tabindex="-1"></iframe></div>
+  <p class="tip">The preview is the real page, scaled down. The clock and countdowns run live.</p>
+ </section>
+</div>
+
+<script>
+{
+const BASE=new URL("../",location.href).href; // .../frontline-break-time/
+const pad=n=>String(n).padStart(2,"0");
+const inHour=()=>{const d=new Date(Date.now()+3600e3);return `${pad(d.getHours())}:${pad(d.getMinutes())}`};
+const nextWeek=()=>{const d=new Date(Date.now()+7*864e5);return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T12:00`};
+const F=(k,label,opts={})=>({k,label,...opts});
+const TYPES={
+ announce:{name:"Announcement",fields:[F("title","Heading",{v:"Heads up"}),F("msg","Message",{area:1,v:"The front lot gets plowed at 2 PM. Please move your cars to the back."}),F("from","From",{hint:"optional",v:"Management"})]},
+ shoutout:{name:"Shout-out",fields:[F("name","Who",{v:"The shipping team"}),F("msg","For",{area:1,v:"Getting every holiday order out the door on time. You crushed it."}),F("from","From",{hint:"optional",v:""}),F("title","Heading",{hint:"optional",v:"Big thanks to"})]},
+ meeting:{name:"Meeting",fields:[F("title","Meeting name",{v:"Team meeting in progress"}),F("room","Room",{hint:"optional",v:"Boardroom"}),F("until","Ends at",{type:"time",v:inHour()})]},
+ countdown:{name:"Countdown",fields:[F("title","Event",{v:"Holiday party"}),F("to","Date and time",{type:"datetime-local",v:nextWeek()}),F("msg","Note",{hint:"optional",v:"Lunch is on us. Bring your appetite."}),F("done","When it arrives, show",{hint:"optional",v:"IT'S TIME!"})]},
+ safety:{name:"Safety",fields:[F("msg","Extra reminder",{hint:"optional, shown first",area:1,v:""}),F("title","Its heading",{hint:"optional",v:""}),F("sec","Seconds per reminder",{type:"number",v:"12"})]}
+};
+let kind="announce";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+$("types").innerHTML=Object.entries(TYPES).map(([k,t])=>`<button type="button" data-k="${k}" aria-pressed="${k===kind}">${t.name}</button>`).join("");
+$("types").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;kind=b.dataset.k;
+ for(const x of $("types").children)x.setAttribute("aria-pressed",x.dataset.k===kind);render()});
+
+function render(){
+ $("form").innerHTML=TYPES[kind].fields.map(f=>`<label for="f_${f.k}">${esc(f.label)} ${f.hint?`<small>(${esc(f.hint)})</small>`:""}</label>`+
+  (f.area?`<textarea id="f_${f.k}" name="${f.k}">${esc(f.v)}</textarea>`:`<input id="f_${f.k}" name="${f.k}" type="${f.type||"text"}" value="${esc(f.v)}"${f.type==="number"?' min="5" max="120"':""}>`)).join("");
+ update();
+}
+let t=null;
+function update(){
+ const q=new URLSearchParams();
+ for(const el of $("form").elements){const v=el.value.trim();if(v)q.set(el.name,v)}
+ const url=`${BASE}${kind}/${q.toString()?"?"+q:""}`;
+ $("url").textContent=url;$("open").href=url;
+ clearTimeout(t);t=setTimeout(()=>{$("frame").src=url},300);
+}
+$("form").addEventListener("input",update);
+$("form").addEventListener("submit",e=>e.preventDefault());
+$("copy").addEventListener("click",async()=>{
+ try{await navigator.clipboard.writeText($("url").textContent)}catch(_){const r=document.createRange();r.selectNodeContents($("url"));const s=getSelection();s.removeAllRanges();s.addRange(r)}
+ $("ok").hidden=false;setTimeout(()=>$("ok").hidden=true,1800);
+});
+const sc=new ResizeObserver(()=>{$("frame").style.transform=`scale(${$("screen").clientWidth/1920})`});sc.observe($("screen"));
+render();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+/* Shared look for the manager cards: Frontline red field, charcoal header, one big white card.
+   Sized in vw/vh so 1080p and 4K TVs look the same; stacks for phones. */
+:root{color-scheme:dark;--red:#D8262F;--red2:#B41D24;--char:#181B1D;--dim:#b8bcc2;--grey:#6b7075}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--red);color:#fff;font:16px/1.5 Roboto,system-ui,sans-serif;overflow:hidden;cursor:none;display:flex;flex-direction:column}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body::before{content:"";position:fixed;inset:-20%;background:repeating-linear-gradient(-45deg,transparent 0 60px,rgba(0,0,0,.06) 60px 120px);z-index:-1}
+header{display:flex;justify-content:space-between;align-items:center;gap:2vw;background:var(--char);padding:2.4vh 4.5vw}
+.brand{font:900 2.4vw/1 Roboto,sans-serif;letter-spacing:-.02em;color:var(--red)}
+.brand small{font:500 1.1vw/1 Roboto,sans-serif;color:var(--dim);margin-left:1vw;letter-spacing:0}
+.clock{font:700 2.6vw/1 Roboto,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.clock span{font-size:.45em;color:var(--dim);margin-left:.3em}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:5vh 4.5vw 6vh}
+.card{position:relative;width:100%;height:100%;max-height:78vh;background:#fff;color:var(--char);border-radius:22px;padding:6vh 5vw;display:flex;flex-direction:column;justify-content:center;gap:3vh;text-align:center;box-shadow:0 2.5vh 0 rgba(0,0,0,.25);transition:opacity .6s,transform .6s}
+.card.dark{background:var(--char);color:#fff}
+.card.out{opacity:0;transform:translateY(3vh) rotate(-.6deg)}
+.tag{position:absolute;top:3vh;left:2.6vw;font:700 1.3vw/1 Roboto,sans-serif;color:var(--grey);display:flex;align-items:center;gap:.7vw}
+.card.dark .tag{color:var(--dim)}
+.tag i{width:1.1vw;height:1.1vw;min-width:10px;min-height:10px;border-radius:50%;background:var(--red)}
+.title{font:400 4.4vw/1.05 Anton,Impact,sans-serif;text-transform:uppercase;text-wrap:balance;letter-spacing:.01em}
+.big{font:900 9vw/1 Roboto,sans-serif;color:var(--red);letter-spacing:-.04em;font-variant-numeric:tabular-nums;text-wrap:balance}
+.body{font:700 3vw/1.25 Roboto,sans-serif;text-wrap:balance;max-width:60ch;margin:0 auto;overflow-wrap:anywhere}
+.meta{font:500 1.8vw/1.3 Roboto,sans-serif;color:var(--grey)}
+.card.dark .meta{color:var(--dim)}
+.bar{height:1.4vh;min-height:8px;background:rgba(0,0,0,.1);border-radius:99px;overflow:hidden;width:70%;margin:0 auto}
+.card.dark .bar{background:rgba(255,255,255,.12)}
+.bar i{display:block;height:100%;width:0;background:var(--red);border-radius:99px;transition:width 1s linear}
+.units{display:flex;justify-content:center;gap:3vw}
+.units div{display:flex;flex-direction:column;align-items:center}
+.units b{font:900 8vw/1 Roboto,sans-serif;color:var(--red);font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.units span{font:700 1.5vw/1.2 Roboto,sans-serif;color:var(--grey);margin-top:.6vh}
+.card.dark .units span{color:var(--dim)}
+.dots{position:absolute;bottom:3vh;left:0;right:0;display:flex;justify-content:center;gap:.6vw}
+.dots i{width:.8vw;height:.8vw;min-width:7px;min-height:7px;border-radius:50%;background:rgba(0,0,0,.15)}
+.card.dark .dots i{background:rgba(255,255,255,.25)}
+.dots i.on{background:var(--red)!important}
+[hidden]{display:none!important}
+@media(max-width:900px){
+ body{overflow:auto;cursor:auto}
+ .brand{font-size:24px}.brand small{font-size:13px}.clock{font-size:24px}
+ main{padding:20px 16px 32px}.card{max-height:none;min-height:70vh;padding:56px 20px 40px}
+ .tag{font-size:13px;top:18px;left:18px}.title{font-size:30px}.big{font-size:60px}.body{font-size:20px}.meta{font-size:15px}
+ .units{gap:14px}.units b{font-size:44px}.units span{font-size:12px}
+}

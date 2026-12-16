@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" data-card="meeting">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontline Meeting in Progress</title>
+<meta name="claude:search" content="A full-screen meeting-in-progress sign for an office TV with a countdown to when the meeting ends and an all-clear when it's over.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../cards/card.css">
+</head>
+<body>
+<header><div class="brand">Frontline<small>Meeting in Progress</small></div><div class="clock" id="clock">--:--</div></header>
+<main>
+ <div class="card" id="card">
+  <div class="tag"><i></i><span id="tag"></span></div>
+  <div class="title" id="title"></div>
+  <div class="big" id="big"></div>
+  <div class="units" id="units" hidden><div><b id="ud">0</b><span>days</span></div><div><b id="uh">00</b><span>hours</span></div><div><b id="um">00</b><span>minutes</span></div><div><b id="us">00</b><span>seconds</span></div></div>
+  <div class="bar" id="barw" hidden><i id="bar"></i></div>
+  <div class="body" id="body"></div>
+  <div class="meta" id="meta"></div>
+  <div class="dots" id="dots"></div>
+ </div>
+</main>
+<script src="../cards/card.js"></script>
+</body>
+</html>

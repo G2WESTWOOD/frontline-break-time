@@ -13,6 +13,18 @@ Office TV pages: live clock, break countdown, rotating office memes.
 | Welcome (lobby greeting) | https://g2westwood.github.io/frontline-break-time/welcome/ | any (`/Welcome/` also works) |
 | All-day (everything in one page) | https://g2westwood.github.io/frontline-break-time/ | any |
 
+## Manager cards (set by the link, no code)
+
+Build a link at https://g2westwood.github.io/frontline-break-time/cards/ and paste it into the kiosk schedule.
+
+| Card | Link | Link settings |
+|---|---|---|
+| Announcement | `/announce/` | `title`, `msg`, `from` |
+| Shout-out | `/shoutout/` | `name`, `msg`, `from`, `title` |
+| Meeting in progress | `/meeting/` | `title`, `room`, `until` (e.g. `14:30`) |
+| Countdown | `/countdown/` | `title`, `to` (e.g. `2026-12-24T12:00`), `msg`, `done` |
+| Safety reminders | `/safety/` | optional `msg`, `title`, `sec` |
+
 ## Welcome page: show a visitor's name
 
 Add `?guest=` to the link, e.g. `https://g2westwood.github.io/frontline-break-time/welcome/?guest=Acme%20Displays` (use `%20` for spaces). Cards and languages are edited in `welcome/index.html` (`CARDS`, `WORDS`).
