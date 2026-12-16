@@ -10,7 +10,12 @@ Office TV pages: live clock, break countdown, rotating office memes.
 | Lunch | https://g2westwood.github.io/frontline-break-time/lunch/ | 11:55 AM – 12:30 PM |
 | Afternoon break | https://g2westwood.github.io/frontline-break-time/afternoon/ | 2:25 – 2:45 PM |
 | Home time (4:30 countdown + GO HOME) | https://g2westwood.github.io/frontline-break-time/home/ | 4:00 – 4:45 PM |
+| Welcome (lobby greeting) | https://g2westwood.github.io/frontline-break-time/welcome/ | any (`/Welcome/` also works) |
 | All-day (everything in one page) | https://g2westwood.github.io/frontline-break-time/ | any |
+
+## Welcome page: show a visitor's name
+
+Add `?guest=` to the link, e.g. `https://g2westwood.github.io/frontline-break-time/welcome/?guest=Acme%20Displays` (use `%20` for spaces). Cards and languages are edited in `welcome/index.html` (`CARDS`, `WORDS`).
 
 ## Editing
 

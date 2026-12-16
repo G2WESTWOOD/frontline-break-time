@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to Frontline</title>
+<meta name="claude:search" content="A full-screen lobby welcome screen for an office TV. It greets visitors with a large rotating welcome in several languages, a live clock and date, and a slideshow of cards about banner stands, trade show displays and signage. Red and charcoal brand colours, like a lobby sign or a welcome board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, confident lobby greeting with a light wink; readable from across the room
+   IDEA: a lobby welcome sign that also shows what Frontline makes
+   PICTURE: a giant rotating "Welcome" plus a slideshow of product cards
+   COLOUR and TYPE: Frontline brand: charcoal board, red #D8262F field, white; Roboto, Anton for card headlines
+   LAYOUT: same 16:9 split as the break pages: greeting left, cards right; stacks on narrow screens */
+:root{color-scheme:dark;--red:#D8262F;--red2:#B41D24;--char:#181B1D;--ink:#fff;--dim:#b8bcc2}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--red);color:var(--ink);font:16px/1.5 Roboto,system-ui,sans-serif;overflow:hidden;cursor:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.wrap{display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);height:100vh}
+.board{display:flex;flex-direction:column;padding:6vh 4vw 5vh 4.5vw;gap:3vh;background:var(--char)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:1vw}
+.brand{font:900 2.8vw/1 Roboto,sans-serif;letter-spacing:-.02em;color:var(--red)}
+.brand small{display:block;font:500 1.15vw/1.3 Roboto,sans-serif;color:var(--dim);letter-spacing:0;margin-top:.6vh}
+.clock{font:700 3.6vw/1 Roboto,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.clock span{font-size:.45em;color:var(--dim);margin-left:.3em}
+.hero{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6vh}
+.greet{font:700 2.2vw/1.1 Roboto,sans-serif;color:var(--red)}
+.word{font:900 8.2vw/.95 Roboto,sans-serif;white-space:nowrap;align-self:flex-start;letter-spacing:-.04em;transition:opacity .5s,transform .5s}
+.word.out{opacity:0;transform:translateY(2vh)}
+.to{font:900 3.4vw/1.05 Roboto,sans-serif;letter-spacing:-.02em}
+.to b{color:var(--red)}
+.lang{font:500 1.3vw/1.2 Roboto,sans-serif;color:var(--dim);min-height:1.3em}
+.guest{display:none;margin-top:1.2vh;padding:1.4vh 1.4vw;border-left:.5vw solid var(--red);background:rgba(255,255,255,.06);font:700 2vw/1.2 Roboto,sans-serif}
+.guest.on{display:block}
+.guest small{display:block;font:500 1.1vw/1.3 Roboto,sans-serif;color:var(--dim)}
+.date{font:500 1.45vw/1.3 Roboto,sans-serif;color:var(--dim);border-top:2px solid rgba(255,255,255,.18);padding-top:2vh}
+.date b{color:var(--ink);font-weight:700}
+</style>
+<div class="wrap">
+<section class="board">
+  <div class="top">
+    <div class="brand">Frontline<small>Welcome</small></div>
+    <div class="clock" id="clock">--:--</div>
+  </div>
+  <div class="hero">
+    <div class="greet" id="greet">Good morning</div>
+    <div class="word" id="word">Welcome</div>
+    <div class="to">to <b>Frontline</b></div>
+    <div class="lang" id="lang">English</div>
+    <div class="guest" id="guest"><small>Today we're welcoming</small><span id="guestName"></span></div>
+  </div>
+  <div class="date" id="date"></div>
+</section>
+
+<style>
+.cards{position:relative;display:flex;flex-direction:column;justify-content:center;padding:6vh 4.5vw 5vh 4vw;gap:3vh;overflow:hidden}
+.cards::before{content:"";position:absolute;inset:-20%;background:repeating-linear-gradient(-45deg,transparent 0 60px,rgba(0,0,0,.06) 60px 120px)}
+.card{position:relative;background:#fff;color:var(--char);border-radius:18px;padding:5vh 3.5vw;min-height:66vh;display:flex;flex-direction:column;justify-content:space-between;text-align:center;box-shadow:0 2.5vh 0 rgba(0,0,0,.25);transition:opacity .6s,transform .6s}
+.card.out{opacity:0;transform:translateY(3vh) rotate(-1deg)}
+.card .tag{position:absolute;top:2.2vh;left:2vw;font:700 1.1vw/1 Roboto,sans-serif;color:#6b7075}
+.ct{font:400 3.7vw/1.05 Anton,Impact,sans-serif;text-transform:uppercase;text-wrap:balance;letter-spacing:.01em}
+.cm{flex:1;display:flex;align-items:center;justify-content:center;padding:3vh 0;font:900 9vw/1 Roboto,sans-serif;color:var(--red);letter-spacing:-.04em;text-transform:uppercase}
+.cb{font:700 2.3vw/1.2 Roboto,sans-serif;text-wrap:balance}
+.card.dark{background:var(--char);color:#fff}
+.card.dark .tag{color:var(--dim)}
+.foot{display:flex;justify-content:flex-end;position:relative}
+.dots{display:flex;gap:.5vw}
+.dots i{width:.8vw;height:.8vw;min-width:7px;min-height:7px;border-radius:50%;background:rgba(255,255,255,.35)}
+.dots i.on{background:#fff}
+@media(max-width:900px){body{overflow:auto;cursor:auto}.wrap{grid-template-columns:1fr;height:auto}
+ .brand{font-size:28px}.brand small,.lang,.date,.guest small{font-size:14px}.clock{font-size:32px}.greet{font-size:20px}.word{font-size:64px}.to{font-size:32px}.guest{font-size:20px}
+ .card{min-height:60vh}.ct{font-size:30px}.cm{font-size:72px}.cb{font-size:20px}.card .tag{font-size:13px}}
+</style>
+<section class="cards">
+  <div class="card" id="card">
+    <div class="tag" id="tag"></div>
+    <div class="ct" id="ct"></div>
+    <div class="cm" id="cm"></div>
+    <div class="cb" id="cb"></div>
+  </div>
+  <div class="foot"><span class="dots" id="dots"></span></div>
+</section>
+</div>
+
+<script>
+{
+/* ===== EDIT ME =====
+   Add a visitor name with ?guest=  e.g.  .../welcome/?guest=Acme%20Displays  */
+const CARD_SECONDS=10, WORD_SECONDS=3;
+const WORDS=[["Welcome","English"],["Bienvenue","Français"],["Bienvenidos","Español"],["Willkommen","Deutsch"],["Benvenuti","Italiano"],["Bem-vindos","Português"],["Welkom","Nederlands"],["Witamy","Polski"]];
+const C=(tag,t,m,b,dark)=>({tag,t,m,b,dark});
+const CARDS=[
+ C("Hello","Glad you're here","HELLO","Make yourself at home. We're happy to see you."),
+ C("What we make","Retractable banner stands","PULL UP","Roll up, pull up, done. Set up in no time.",true),
+ C("What we make","Tension banner stands","STRETCH","Fabric graphics pulled tight and wrinkle-free."),
+ C("What we make","Textile and show displays","BOOTH","Big, bright backdrops for the trade show floor.",true),
+ C("What we make","Outdoor displays","OUTSIDE","Signs and flags made to stand up to the weather."),
+ C("What we make","Information displays and signage","THIS WAY","Helping people find where they're going.",true),
+ C("What we make","Print media","PRINT","The graphics that go on all of the above."),
+ C("What we make","Supplies, tools, parts and accessories","EXTRAS","Cases, lights and spares to keep displays going.",true),
+ C("Fun fact","Everything on this screen is a display","META","You're looking at one right now. We can't help ourselves."),
+ C("Look around","Need a display?","ASK US","Banner stands, booths, signs. If it stands up and gets noticed, ask us.",true)
+];
+
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,"0");
+
+const guest=new URLSearchParams(location.search).get("guest");
+if(guest){$("guestName").textContent=guest.slice(0,60);$("guest").classList.add("on")}
+
+function tick(){
+  const n=new Date(),h=n.getHours();
+  $("clock").innerHTML=`${(h%12)||12}:${pad(n.getMinutes())}<span>${h<12?"AM":"PM"}</span>`;
+  $("greet").textContent=h<12?"Good morning":h<17?"Good afternoon":"Good evening";
+  const d=n.toLocaleDateString("en-CA",{weekday:"long",month:"long",day:"numeric",year:"numeric"});
+  const [wd,...rest]=d.split(", ");
+  $("date").innerHTML="";const b=document.createElement("b");b.textContent=wd;$("date").append(b,document.createTextNode(", "+rest.join(", ")));
+}
+
+// shrink the big word until it fits its column
+function fit(){const w=$("word");w.style.fontSize="";const max=w.parentElement.clientWidth;let f=parseFloat(getComputedStyle(w).fontSize);while(w.offsetWidth>max&&f>20){f-=2;w.style.fontSize=f+"px"}}
+addEventListener("resize",fit);
+let wi=0;
+function nextWord(){
+  wi=(wi+1)%WORDS.length;$("word").classList.add("out");
+  setTimeout(()=>{$("word").textContent=WORDS[wi][0];$("lang").textContent=WORDS[wi][1];fit();$("word").classList.remove("out")},500);
+}
+
+let ci=0;
+function showCard(){
+  const c=CARDS[ci],card=$("card");
+  card.classList.add("out");
+  setTimeout(()=>{
+    card.classList.toggle("dark",!!c.dark);
+    $("tag").textContent=c.tag;$("ct").textContent=c.t;$("cm").textContent=c.m;$("cb").textContent=c.b;
+    $("dots").innerHTML=CARDS.map((_,i)=>`<i class="${i===ci?"on":""}"></i>`).join("");
+    card.classList.remove("out");
+    ci=(ci+1)%CARDS.length;
+  },600);
+}
+
+const wake=async()=>{try{await navigator.wakeLock?.request("screen")}catch(_){}};wake();
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")wake()});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")showCard()});
+document.addEventListener("click",()=>{try{const p=document.documentElement.requestFullscreen?.();p&&p.catch(()=>{})}catch(_){}});
+
+tick();setInterval(tick,1000);
+setInterval(nextWord,WORD_SECONDS*1000);
+showCard();setInterval(showCard,CARD_SECONDS*1000);
+}
+</script>
+</body>
+</html>
