@@ -1,0 +1,357 @@
+{
+ "_how": "Each break page's memes with the date they went live. A refresh swaps out the oldest half of each list and adds the swapped-out top lines to 'retired' so they aren't reused soon. Memes themselves live in index.html; run build.py after editing.",
+ "lists": {
+  "MORNING_MEMES": [
+   {
+    "top": "The forklift warmed up in 5 minutes",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Morning break: 15 minutes",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "The early bird gets the worm",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Morning plan: be super productive",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Morning to-do list: 12 items",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "First email of the day",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Me at 9:54",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Toast at my desk",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Brain at 7 AM: loading",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Reached for my coffee",
+    "added": "2026-12-18"
+   }
+  ],
+  "LUNCH_MEMES": [
+   {
+    "top": "11:59: \"Anyone want anything?\"",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Brought leftovers from home",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Lunch plan: eat, then go for a walk",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Opening my lunch at 12:00",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Microwave: 2 minutes",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "The sandwich I packed at 6 AM",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "\"I'll just have a light lunch\"",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Free food in the break room",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Lunch break: 30 minutes",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Forgot my lunch at home",
+    "added": "2026-12-18"
+   }
+  ],
+  "AFTERNOON_MEMES": [
+   {
+    "top": "2:30 PM",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Me at 2:25",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "My afternoon plan:",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Pallets don't move themselves",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "\"How's your day going?\"",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Afternoon coffee",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Looked at my to-do list",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "The snack I saved for 2:30",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Afternoon break: 15 minutes",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "The 2 PM yawn is contagious",
+    "added": "2026-12-18"
+   }
+  ],
+  "HOME_MEMES": [
+   {
+    "top": "4:15 PM",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Saved my work",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "The last pallet of the day",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Me at 4:29",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "\"See you tomorrow!\"",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Tomorrow's problems",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "Home time plan: relax",
+    "added": "2026-12-18"
+   },
+   {
+    "top": "The clock at 4:25",
+    "added": "2026-12-18"
+   }
+  ]
+ },
+ "retired": [
+  {
+   "top": "Me at 9:00 AM: a person",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "First coffee is for survival",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Morning standup",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Monday morning inbox",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "\"Good morning!\"",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Snooze button: pressed 4 times",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "The coffee machine at 10:00",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Me on the morning call",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Breakfast at my desk",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "10 AM: been here an hour",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Me at 11:58",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Whoever microwaves fish in the office",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Me: I packed a healthy lunch",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Labelled my lunch with my name",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "The microwave line at 12:00",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "\"Just 30 seconds\" on the microwave",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Eating lunch at my desk",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Lunch break: 30 minutes",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Someone's leftovers in the fridge",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Post-lunch meeting at 12:30",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "2:30 PM energy",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Lunch was delicious",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Me at 2:29",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "The afternoon slump",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Coffee number three",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "3 PM invite: \"just a quick sync\"",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Snack drawer at 2:30 PM",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "My to-do list at 2:30",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Halfway through the afternoon",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Afternoon break: 15 minutes",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "4:29 PM: coat on, bag packed",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Things I'm taking home tonight:",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Boss: got a minute before you leave?",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "The parking lot at 4:31",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Work-life balance",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Your desk will still be here tomorrow",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Me logging off at 4:30",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-18"
+  },
+  {
+   "top": "Inbox at 4:30",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-18"
+  }
+ ]
+}
