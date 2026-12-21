@@ -3,26 +3,6 @@
  "lists": {
   "MORNING_MEMES": [
    {
-    "top": "The forklift warmed up in 5 minutes",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Morning break: 15 minutes",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "The early bird gets the worm",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Morning plan: be super productive",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Morning to-do list: 12 items",
-    "added": "2026-12-18"
-   },
-   {
     "top": "First email of the day",
     "added": "2026-12-18"
    },
@@ -41,29 +21,29 @@
    {
     "top": "Reached for my coffee",
     "added": "2026-12-18"
+   },
+   {
+    "top": "Clocked in at 8:00",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "Someone brought donuts",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "Got the parking spot by the door",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "First sip of hot coffee",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "The scanner battery at 8 AM: 100%",
+    "added": "2026-12-21"
    }
   ],
   "LUNCH_MEMES": [
-   {
-    "top": "11:59: \"Anyone want anything?\"",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Brought leftovers from home",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Lunch plan: eat, then go for a walk",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Opening my lunch at 12:00",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Microwave: 2 minutes",
-    "added": "2026-12-18"
-   },
    {
     "top": "The sandwich I packed at 6 AM",
     "added": "2026-12-18"
@@ -83,29 +63,29 @@
    {
     "top": "Forgot my lunch at home",
     "added": "2026-12-18"
+   },
+   {
+    "top": "Smelled someone's lunch from across the room",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "Back from lunch at 12:31",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "Lunch table conversation:",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "Ate my snacks at 10 AM",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "The fridge at 12:00",
+    "added": "2026-12-21"
    }
   ],
   "AFTERNOON_MEMES": [
-   {
-    "top": "2:30 PM",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Me at 2:25",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "My afternoon plan:",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Pallets don't move themselves",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "\"How's your day going?\"",
-    "added": "2026-12-18"
-   },
    {
     "top": "Afternoon coffee",
     "added": "2026-12-18"
@@ -125,25 +105,29 @@
    {
     "top": "The 2 PM yawn is contagious",
     "added": "2026-12-18"
+   },
+   {
+    "top": "2:15 PM",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "Stretched at my desk",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "Refilled my water bottle",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "\"Quick question\" at 2:00",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "Afternoon break plan: rest my eyes",
+    "added": "2026-12-21"
    }
   ],
   "HOME_MEMES": [
-   {
-    "top": "4:15 PM",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Saved my work",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "The last pallet of the day",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Me at 4:29",
-    "added": "2026-12-18"
-   },
    {
     "top": "\"See you tomorrow!\"",
     "added": "2026-12-18"
@@ -159,6 +143,22 @@
    {
     "top": "The clock at 4:25",
     "added": "2026-12-18"
+   },
+   {
+    "top": "Wrapped up my last task",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "4:10 PM",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "The drive home",
+    "added": "2026-12-21"
+   },
+   {
+    "top": "Coat on at 4:28",
+    "added": "2026-12-21"
    }
   ]
  },
@@ -352,6 +352,101 @@
    "top": "Inbox at 4:30",
    "list": "HOME_MEMES",
    "retired": "2026-12-18"
+  },
+  {
+   "top": "The forklift warmed up in 5 minutes",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "Morning break: 15 minutes",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "The early bird gets the worm",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "Morning plan: be super productive",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "Morning to-do list: 12 items",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "11:59: \"Anyone want anything?\"",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "Brought leftovers from home",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "Lunch plan: eat, then go for a walk",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "Opening my lunch at 12:00",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "Microwave: 2 minutes",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "2:30 PM",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "Me at 2:25",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "My afternoon plan:",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "Pallets don't move themselves",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "\"How's your day going?\"",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "4:15 PM",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "Saved my work",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "The last pallet of the day",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-21"
+  },
+  {
+   "top": "Me at 4:29",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-21"
   }
  ]
 }
