@@ -3,26 +3,6 @@
  "lists": {
   "MORNING_MEMES": [
    {
-    "top": "First email of the day",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Me at 9:54",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Toast at my desk",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Brain at 7 AM: loading",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Reached for my coffee",
-    "added": "2026-12-18"
-   },
-   {
     "top": "Clocked in at 8:00",
     "added": "2026-12-21"
    },
@@ -41,29 +21,29 @@
    {
     "top": "The scanner battery at 8 AM: 100%",
     "added": "2026-12-21"
+   },
+   {
+    "top": "Me at 8:01",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "Logged in on the first try",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "The warehouse heater at 8 AM",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "Coffee pot: empty",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "Said \"morning\" to the whole team",
+    "added": "2026-12-22"
    }
   ],
   "LUNCH_MEMES": [
-   {
-    "top": "The sandwich I packed at 6 AM",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "\"I'll just have a light lunch\"",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Free food in the break room",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Lunch break: 30 minutes",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Forgot my lunch at home",
-    "added": "2026-12-18"
-   },
    {
     "top": "Smelled someone's lunch from across the room",
     "added": "2026-12-21"
@@ -83,29 +63,29 @@
    {
     "top": "The fridge at 12:00",
     "added": "2026-12-21"
+   },
+   {
+    "top": "Lunch at 12:00",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "The microwave beeped",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "Soup for lunch",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "Found a loonie in my coat",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "Lunch break walk",
+    "added": "2026-12-22"
    }
   ],
   "AFTERNOON_MEMES": [
-   {
-    "top": "Afternoon coffee",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Looked at my to-do list",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "The snack I saved for 2:30",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Afternoon break: 15 minutes",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "The 2 PM yawn is contagious",
-    "added": "2026-12-18"
-   },
    {
     "top": "2:15 PM",
     "added": "2026-12-21"
@@ -125,25 +105,29 @@
    {
     "top": "Afternoon break plan: rest my eyes",
     "added": "2026-12-21"
+   },
+   {
+    "top": "Checked the clock at 2:00",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "The 3 PM sugar crash",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "Afternoon break: stood up to stretch",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "Finished a task before 3 PM",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "Found the good pen",
+    "added": "2026-12-22"
    }
   ],
   "HOME_MEMES": [
-   {
-    "top": "\"See you tomorrow!\"",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Tomorrow's problems",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "Home time plan: relax",
-    "added": "2026-12-18"
-   },
-   {
-    "top": "The clock at 4:25",
-    "added": "2026-12-18"
-   },
    {
     "top": "Wrapped up my last task",
     "added": "2026-12-21"
@@ -159,6 +143,22 @@
    {
     "top": "Coat on at 4:28",
     "added": "2026-12-21"
+   },
+   {
+    "top": "Shut down my computer",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "Last call of the day",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "Heading out at 4:30",
+    "added": "2026-12-22"
+   },
+   {
+    "top": "The car at 4:30 in December",
+    "added": "2026-12-22"
    }
   ]
  },
@@ -447,6 +447,101 @@
    "top": "Me at 4:29",
    "list": "HOME_MEMES",
    "retired": "2026-12-21"
+  },
+  {
+   "top": "First email of the day",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Me at 9:54",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Toast at my desk",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Brain at 7 AM: loading",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Reached for my coffee",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "The sandwich I packed at 6 AM",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "\"I'll just have a light lunch\"",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Free food in the break room",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Lunch break: 30 minutes",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Forgot my lunch at home",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Afternoon coffee",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Looked at my to-do list",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "The snack I saved for 2:30",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Afternoon break: 15 minutes",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "The 2 PM yawn is contagious",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "\"See you tomorrow!\"",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Tomorrow's problems",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "Home time plan: relax",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-22"
+  },
+  {
+   "top": "The clock at 4:25",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-22"
   }
  ]
 }
