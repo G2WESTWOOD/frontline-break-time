@@ -3,26 +3,6 @@
  "lists": {
   "MORNING_MEMES": [
    {
-    "top": "Me at 8:01",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "Logged in on the first try",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "The warehouse heater at 8 AM",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "Coffee pot: empty",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "Said \"morning\" to the whole team",
-    "added": "2026-12-22"
-   },
-   {
     "top": "Found my safety vest on the first try",
     "added": "2026-12-23"
    },
@@ -41,29 +21,29 @@
    {
     "top": "Morning break at 10:00",
     "added": "2026-12-23"
+   },
+   {
+    "top": "Hung my coat on the hook",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Started the day with a to-do list",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Walked in from the cold",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "The first forklift beep of the day",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Wore two pairs of socks today",
+    "added": "2026-12-25"
    }
   ],
   "LUNCH_MEMES": [
-   {
-    "top": "Lunch at 12:00",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "The microwave beeped",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "Soup for lunch",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "Found a loonie in my coat",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "Lunch break walk",
-    "added": "2026-12-22"
-   },
    {
     "top": "Lunch plan: something healthy",
     "added": "2026-12-23"
@@ -83,29 +63,29 @@
    {
     "top": "Sat in the warm car for lunch",
     "added": "2026-12-23"
+   },
+   {
+    "top": "Grabbed a fork from the drawer",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "My lunch bag ice pack",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Shared my cookies at lunch",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Took the long way to the break room",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Peeked at my lunch at 11:30",
+    "added": "2026-12-25"
    }
   ],
   "AFTERNOON_MEMES": [
-   {
-    "top": "Checked the clock at 2:00",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "The 3 PM sugar crash",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "Afternoon break: stood up to stretch",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "Finished a task before 3 PM",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "Found the good pen",
-    "added": "2026-12-22"
-   },
    {
     "top": "The 2 o'clock coffee run",
     "added": "2026-12-23"
@@ -125,25 +105,29 @@
    {
     "top": "The afternoon sun through the window",
     "added": "2026-12-23"
+   },
+   {
+    "top": "Stood by the dock door for some air",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "The 3 PM stretch",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Scanned the last pallet on my list",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Afternoon tea in my favourite mug",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Looked at the clock: 3:45",
+    "added": "2026-12-25"
    }
   ],
   "HOME_MEMES": [
-   {
-    "top": "Shut down my computer",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "Last call of the day",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "Heading out at 4:30",
-    "added": "2026-12-22"
-   },
-   {
-    "top": "The car at 4:30 in December",
-    "added": "2026-12-22"
-   },
    {
     "top": "Turned off the desk lamp",
     "added": "2026-12-23"
@@ -159,6 +143,22 @@
    {
     "top": "Said bye to the team",
     "added": "2026-12-23"
+   },
+   {
+    "top": "Tidied my desk for the night",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Found my car keys on the first try",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Walked out to the parking lot",
+    "added": "2026-12-25"
+   },
+   {
+    "top": "Wrote tomorrow's to-do list",
+    "added": "2026-12-25"
    }
   ]
  },
@@ -637,6 +637,101 @@
    "top": "Coat on at 4:28",
    "list": "HOME_MEMES",
    "retired": "2026-12-23"
+  },
+  {
+   "top": "Me at 8:01",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Logged in on the first try",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "The warehouse heater at 8 AM",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Coffee pot: empty",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Said \"morning\" to the whole team",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Lunch at 12:00",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "The microwave beeped",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Soup for lunch",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Found a loonie in my coat",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Lunch break walk",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Checked the clock at 2:00",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "The 3 PM sugar crash",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Afternoon break: stood up to stretch",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Finished a task before 3 PM",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Found the good pen",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Shut down my computer",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Last call of the day",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "Heading out at 4:30",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-25"
+  },
+  {
+   "top": "The car at 4:30 in December",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-25"
   }
  ]
 }
