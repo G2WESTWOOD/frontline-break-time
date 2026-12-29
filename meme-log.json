@@ -3,26 +3,6 @@
  "lists": {
   "MORNING_MEMES": [
    {
-    "top": "Hung my coat on the hook",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Started the day with a to-do list",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Walked in from the cold",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "The first forklift beep of the day",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Wore two pairs of socks today",
-    "added": "2026-12-25"
-   },
-   {
     "top": "Coffee in a travel mug",
     "added": "2026-12-28"
    },
@@ -41,29 +21,29 @@
    {
     "top": "Morning huddle on the floor",
     "added": "2026-12-28"
+   },
+   {
+    "top": "Turned on the shop lights",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Wiped the frost off my safety glasses",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Got to work five minutes early",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Laced up my work boots",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Checked the schedule board",
+    "added": "2026-12-29"
    }
   ],
   "LUNCH_MEMES": [
-   {
-    "top": "Grabbed a fork from the drawer",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "My lunch bag ice pack",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Shared my cookies at lunch",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Took the long way to the break room",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Peeked at my lunch at 11:30",
-    "added": "2026-12-25"
-   },
    {
     "top": "Packed my lunch last night",
     "added": "2026-12-28"
@@ -83,29 +63,29 @@
    {
     "top": "Ate lunch by the window",
     "added": "2026-12-28"
+   },
+   {
+    "top": "Someone ordered pizza for the team",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Grilled cheese in the toaster oven",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Brought hot chocolate from home",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Played cards at lunch",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Saved room for dessert",
+    "added": "2026-12-29"
    }
   ],
   "AFTERNOON_MEMES": [
-   {
-    "top": "Stood by the dock door for some air",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "The 3 PM stretch",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Scanned the last pallet on my list",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Afternoon tea in my favourite mug",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Looked at the clock: 3:45",
-    "added": "2026-12-25"
-   },
    {
     "top": "Refilled the stapler",
     "added": "2026-12-28"
@@ -125,25 +105,29 @@
    {
     "top": "Cleared the label printer jam",
     "added": "2026-12-28"
+   },
+   {
+    "top": "Swept up around my station",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Got the last shipment out the door",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Looked everywhere for the pallet jack",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Restocked the shrink wrap",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Afternoon snack: an orange",
+    "added": "2026-12-29"
    }
   ],
   "HOME_MEMES": [
-   {
-    "top": "Tidied my desk for the night",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Found my car keys on the first try",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Walked out to the parking lot",
-    "added": "2026-12-25"
-   },
-   {
-    "top": "Wrote tomorrow's to-do list",
-    "added": "2026-12-25"
-   },
    {
     "top": "Brushed the snow off the car",
     "added": "2026-12-28"
@@ -159,6 +143,22 @@
    {
     "top": "Clocked out on time",
     "added": "2026-12-28"
+   },
+   {
+    "top": "Locked up the dock doors",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Hung up my safety vest",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "The car heater finally kicked in",
+    "added": "2026-12-29"
+   },
+   {
+    "top": "Switched off the shop radio",
+    "added": "2026-12-29"
    }
   ]
  },
@@ -827,6 +827,101 @@
    "top": "Said bye to the team",
    "list": "HOME_MEMES",
    "retired": "2026-12-28"
+  },
+  {
+   "top": "Hung my coat on the hook",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Started the day with a to-do list",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Walked in from the cold",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "The first forklift beep of the day",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Wore two pairs of socks today",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Grabbed a fork from the drawer",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "My lunch bag ice pack",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Shared my cookies at lunch",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Took the long way to the break room",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Peeked at my lunch at 11:30",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Stood by the dock door for some air",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "The 3 PM stretch",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Scanned the last pallet on my list",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Afternoon tea in my favourite mug",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Looked at the clock: 3:45",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Tidied my desk for the night",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Found my car keys on the first try",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Walked out to the parking lot",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-29"
+  },
+  {
+   "top": "Wrote tomorrow's to-do list",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-29"
   }
  ]
 }
