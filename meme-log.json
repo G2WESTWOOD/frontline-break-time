@@ -3,26 +3,6 @@
  "lists": {
   "MORNING_MEMES": [
    {
-    "top": "Coffee in a travel mug",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Found a spot by the heater",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Back after the long weekend",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Shovelled the driveway before work",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Morning huddle on the floor",
-    "added": "2026-12-28"
-   },
-   {
     "top": "Turned on the shop lights",
     "added": "2026-12-29"
    },
@@ -41,29 +21,29 @@
    {
     "top": "Checked the schedule board",
     "added": "2026-12-29"
+   },
+   {
+    "top": "Plugged in the block heater last night",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Grabbed a fresh pair of work gloves",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Last week of the year",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Hot oatmeal for breakfast",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Toque hair this morning",
+    "added": "2026-12-30"
    }
   ],
   "LUNCH_MEMES": [
-   {
-    "top": "Packed my lunch last night",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Holiday leftovers for lunch",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Found the last clean mug",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Lunch break crossword",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Ate lunch by the window",
-    "added": "2026-12-28"
-   },
    {
     "top": "Someone ordered pizza for the team",
     "added": "2026-12-29"
@@ -83,29 +63,29 @@
    {
     "top": "Saved room for dessert",
     "added": "2026-12-29"
+   },
+   {
+    "top": "Shared a box of clementines",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Leftover shortbread in the break room",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Heated up some lasagna",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Lunch break chess match",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Finished lunch with time to spare",
+    "added": "2026-12-30"
    }
   ],
   "AFTERNOON_MEMES": [
-   {
-    "top": "Refilled the stapler",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Taped up the last box on the cart",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "2:30 and still full of energy",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "The afternoon truck showed up on time",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Cleared the label printer jam",
-    "added": "2026-12-28"
-   },
    {
     "top": "Swept up around my station",
     "added": "2026-12-29"
@@ -125,25 +105,29 @@
    {
     "top": "Afternoon snack: an orange",
     "added": "2026-12-29"
+   },
+   {
+    "top": "Found the missing tape measure",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Wrapped the last pallet perfectly",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Updated the whiteboard",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Counted the inventory twice",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Emptied the recycling bin",
+    "added": "2026-12-30"
    }
   ],
   "HOME_MEMES": [
-   {
-    "top": "Brushed the snow off the car",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Packed up my lunch bag",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Warmed up the car before heading out",
-    "added": "2026-12-28"
-   },
-   {
-    "top": "Clocked out on time",
-    "added": "2026-12-28"
-   },
    {
     "top": "Locked up the dock doors",
     "added": "2026-12-29"
@@ -159,6 +143,22 @@
    {
     "top": "Switched off the shop radio",
     "added": "2026-12-29"
+   },
+   {
+    "top": "Almost the end of the year",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Plugged my phone in for the drive",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Pulled into the driveway",
+    "added": "2026-12-30"
+   },
+   {
+    "top": "Took off my steel-toe boots",
+    "added": "2026-12-30"
    }
   ]
  },
@@ -922,6 +922,101 @@
    "top": "Wrote tomorrow's to-do list",
    "list": "HOME_MEMES",
    "retired": "2026-12-29"
+  },
+  {
+   "top": "Coffee in a travel mug",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Found a spot by the heater",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Back after the long weekend",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Shovelled the driveway before work",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Morning huddle on the floor",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Packed my lunch last night",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Holiday leftovers for lunch",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Found the last clean mug",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Lunch break crossword",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Ate lunch by the window",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Refilled the stapler",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Taped up the last box on the cart",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "2:30 and still full of energy",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "The afternoon truck showed up on time",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Cleared the label printer jam",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Brushed the snow off the car",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Packed up my lunch bag",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Warmed up the car before heading out",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-30"
+  },
+  {
+   "top": "Clocked out on time",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-30"
   }
  ]
 }
