@@ -3,26 +3,6 @@
  "lists": {
   "MORNING_MEMES": [
    {
-    "top": "Turned on the shop lights",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Wiped the frost off my safety glasses",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Got to work five minutes early",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Laced up my work boots",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Checked the schedule board",
-    "added": "2026-12-29"
-   },
-   {
     "top": "Plugged in the block heater last night",
     "added": "2026-12-30"
    },
@@ -41,29 +21,29 @@
    {
     "top": "Toque hair this morning",
     "added": "2026-12-30"
+   },
+   {
+    "top": "Last day of the year",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Found my lucky hat",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "The forklift charger light was green",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Cleared the snow off the loading ramp",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Second cup of coffee",
+    "added": "2026-12-31"
    }
   ],
   "LUNCH_MEMES": [
-   {
-    "top": "Someone ordered pizza for the team",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Grilled cheese in the toaster oven",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Brought hot chocolate from home",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Played cards at lunch",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Saved room for dessert",
-    "added": "2026-12-29"
-   },
    {
     "top": "Shared a box of clementines",
     "added": "2026-12-30"
@@ -83,29 +63,29 @@
    {
     "top": "Finished lunch with time to spare",
     "added": "2026-12-30"
+   },
+   {
+    "top": "Brought noodles in a thermos",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Someone brought in a veggie tray",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Microwave popcorn at lunch",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Made plans for New Year's Eve",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Toasted a bagel for lunch",
+    "added": "2026-12-31"
    }
   ],
   "AFTERNOON_MEMES": [
-   {
-    "top": "Swept up around my station",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Got the last shipment out the door",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Looked everywhere for the pallet jack",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Restocked the shrink wrap",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Afternoon snack: an orange",
-    "added": "2026-12-29"
-   },
    {
     "top": "Found the missing tape measure",
     "added": "2026-12-30"
@@ -125,25 +105,29 @@
    {
     "top": "Emptied the recycling bin",
     "added": "2026-12-30"
+   },
+   {
+    "top": "Labelled every bin on the shelf",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Organized the tool cart",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Packed the last order of the year",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Afternoon snack: a handful of almonds",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Caught up on all my paperwork",
+    "added": "2026-12-31"
    }
   ],
   "HOME_MEMES": [
-   {
-    "top": "Locked up the dock doors",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Hung up my safety vest",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "The car heater finally kicked in",
-    "added": "2026-12-29"
-   },
-   {
-    "top": "Switched off the shop radio",
-    "added": "2026-12-29"
-   },
    {
     "top": "Almost the end of the year",
     "added": "2026-12-30"
@@ -159,6 +143,22 @@
    {
     "top": "Took off my steel-toe boots",
     "added": "2026-12-30"
+   },
+   {
+    "top": "Last shift of the year: done",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Wished everyone a happy new year",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Last one out of the break room",
+    "added": "2026-12-31"
+   },
+   {
+    "top": "Put on my warmest jacket",
+    "added": "2026-12-31"
    }
   ]
  },
@@ -1017,6 +1017,101 @@
    "top": "Clocked out on time",
    "list": "HOME_MEMES",
    "retired": "2026-12-30"
+  },
+  {
+   "top": "Turned on the shop lights",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Wiped the frost off my safety glasses",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Got to work five minutes early",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Laced up my work boots",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Checked the schedule board",
+   "list": "MORNING_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Someone ordered pizza for the team",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Grilled cheese in the toaster oven",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Brought hot chocolate from home",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Played cards at lunch",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Saved room for dessert",
+   "list": "LUNCH_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Swept up around my station",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Got the last shipment out the door",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Looked everywhere for the pallet jack",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Restocked the shrink wrap",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Afternoon snack: an orange",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Locked up the dock doors",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Hung up my safety vest",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "The car heater finally kicked in",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-31"
+  },
+  {
+   "top": "Switched off the shop radio",
+   "list": "HOME_MEMES",
+   "retired": "2026-12-31"
   }
  ]
 }
