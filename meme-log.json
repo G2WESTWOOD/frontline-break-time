@@ -3,26 +3,6 @@
  "lists": {
   "MORNING_MEMES": [
    {
-    "top": "Plugged in the block heater last night",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Grabbed a fresh pair of work gloves",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Last week of the year",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Hot oatmeal for breakfast",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Toque hair this morning",
-    "added": "2026-12-30"
-   },
-   {
     "top": "Last day of the year",
     "added": "2026-12-31"
    },
@@ -41,29 +21,29 @@
    {
     "top": "Second cup of coffee",
     "added": "2026-12-31"
+   },
+   {
+    "top": "First morning of 2027",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Scraped the frost off the windshield",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Wrote the new year on my first label",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Heated seats on the drive in",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Packed a thermos of tea",
+    "added": "2027-01-01"
    }
   ],
   "LUNCH_MEMES": [
-   {
-    "top": "Shared a box of clementines",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Leftover shortbread in the break room",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Heated up some lasagna",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Lunch break chess match",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Finished lunch with time to spare",
-    "added": "2026-12-30"
-   },
    {
     "top": "Brought noodles in a thermos",
     "added": "2026-12-31"
@@ -83,29 +63,29 @@
    {
     "top": "Toasted a bagel for lunch",
     "added": "2026-12-31"
+   },
+   {
+    "top": "Leftover holiday turkey sandwich",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Brought a big pot of chili",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "New Year's goal: more veggies",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Grilled cheese in the break room",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Split a pizza with the team",
+    "added": "2027-01-01"
    }
   ],
   "AFTERNOON_MEMES": [
-   {
-    "top": "Found the missing tape measure",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Wrapped the last pallet perfectly",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Updated the whiteboard",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Counted the inventory twice",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Emptied the recycling bin",
-    "added": "2026-12-30"
-   },
    {
     "top": "Labelled every bin on the shelf",
     "added": "2026-12-31"
@@ -125,25 +105,29 @@
    {
     "top": "Caught up on all my paperwork",
     "added": "2026-12-31"
+   },
+   {
+    "top": "Swept the whole dock floor",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Loaded a fresh roll in the label printer",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Started a fresh logbook for 2027",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Fixed the squeaky cart wheel",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Loaded the truck in record time",
+    "added": "2027-01-01"
    }
   ],
   "HOME_MEMES": [
-   {
-    "top": "Almost the end of the year",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Plugged my phone in for the drive",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Pulled into the driveway",
-    "added": "2026-12-30"
-   },
-   {
-    "top": "Took off my steel-toe boots",
-    "added": "2026-12-30"
-   },
    {
     "top": "Last shift of the year: done",
     "added": "2026-12-31"
@@ -159,6 +143,22 @@
    {
     "top": "Put on my warmest jacket",
     "added": "2026-12-31"
+   },
+   {
+    "top": "New year, same parking spot",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Packed my lunch bag for the next shift",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Hung up the new calendar at home",
+    "added": "2027-01-01"
+   },
+   {
+    "top": "Shovelled the driveway after work",
+    "added": "2027-01-01"
    }
   ]
  },
@@ -1112,6 +1112,101 @@
    "top": "Switched off the shop radio",
    "list": "HOME_MEMES",
    "retired": "2026-12-31"
+  },
+  {
+   "top": "Plugged in the block heater last night",
+   "list": "MORNING_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Grabbed a fresh pair of work gloves",
+   "list": "MORNING_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Last week of the year",
+   "list": "MORNING_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Hot oatmeal for breakfast",
+   "list": "MORNING_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Toque hair this morning",
+   "list": "MORNING_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Shared a box of clementines",
+   "list": "LUNCH_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Leftover shortbread in the break room",
+   "list": "LUNCH_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Heated up some lasagna",
+   "list": "LUNCH_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Lunch break chess match",
+   "list": "LUNCH_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Finished lunch with time to spare",
+   "list": "LUNCH_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Found the missing tape measure",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Wrapped the last pallet perfectly",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Updated the whiteboard",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Counted the inventory twice",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Emptied the recycling bin",
+   "list": "AFTERNOON_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Almost the end of the year",
+   "list": "HOME_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Plugged my phone in for the drive",
+   "list": "HOME_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Pulled into the driveway",
+   "list": "HOME_MEMES",
+   "retired": "2027-01-01"
+  },
+  {
+   "top": "Took off my steel-toe boots",
+   "list": "HOME_MEMES",
+   "retired": "2027-01-01"
   }
  ]
 }
